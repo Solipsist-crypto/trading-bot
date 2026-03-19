@@ -17,7 +17,8 @@ TG_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID")
 COST_PER_TRADE = 5.0
 LEVERAGE = 20
 SYMBOLS = ["BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT", "ADAUSDT", 
-           "DOTUSDT", "MATICUSDT", "LTCUSDT", "AVAXUSDT", "LINKUSDT"]
+           "DOTUSDT", "MATICUSDT", "LTCUSDT", "AVAXUSDT", "LINKUSDT",
+           "NEARUSDT", "STXUSDT", "FETUSDT", "INJUSDT", "RNDRUSDT"]
 
 bot = telebot.TeleBot(TG_TOKEN)
 session = HTTP(testnet=False, demo=True, api_key=API_KEY, api_secret=API_SECRET)
