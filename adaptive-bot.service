@@ -1,0 +1,18 @@
+[Unit]
+Description=Adaptive Trading Bot
+After=network.target
+
+[Service]
+Type=simple
+User=YOUR_USERNAME
+WorkingDirectory=/path/to/your/project
+Environment="PATH=/path/to/your/project/venv/bin"
+EnvironmentFile=/path/to/your/project/key.sh
+ExecStart=/path/to/your/project/venv/bin/python3 /path/to/your/project/main_adaptive.py
+Restart=always
+RestartSec=10
+StandardOutput=append:/path/to/your/project/bot.log
+StandardError=append:/path/to/your/project/bot.log
+
+[Install]
+WantedBy=multi-user.target
