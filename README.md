@@ -1,22 +1,60 @@
-# 🛡️ Bybit Sniper Bot v3.0 (Volume Hunter Edition)
+# 🤖 Adaptive Trading Bot
 
-Професійний торговий інструмент для автоматизації торгівлі на **Bybit (Demo/Real)**, що працює на основі аналізу об'ємних аномалій та пробоїв локальних діапазонів.
+AI-driven trading bot with adaptive strategies for cryptocurrency markets.
 
-## 🛠 Основні функції
-* **Volume Spike Detection:** Вхід у позицію лише при сплеску об'єму (x1.8+ від середнього).
-* **Hard Risk Management:** Фіксована маржа (5 USDT), плече 20x.
-* **Pure Math:** Співвідношення Risk/Reward — **1:2** (SL 1.5% / TP 3.0%).
-* **Data Science Ready:** Розширене логування тех-даних (`Relative Volume`, `Hour`) у SQLite для подальшого аналізу.
-* **Admin Tools:** Кнопки очищення статистики та експорту бази даних прямо в Telegram.
+## 🎯 Features
 
-## 📊 Стратегія (V.I.R.B.)
-Бот використовує логіку **VSA (Volume Spread Analysis)**, ігноруючи запізнілі індикатори:
-1.  **Таймфрейм:** M15 (мінімізація ринкового шуму).
-2.  **Аналіз:** Розрахунок середнього об'єму за останні 20 свічок.
-3.  **Сигнал:** Закриття свічки вище/нижче екстремумів останніх 5 свічок, підтверджене аномальним об'ємом.
+- **AI Market Analysis** - Automatic detection of market regimes (Trend/Range/Chaos)
+- **Adaptive Strategies** - Dynamic strategy selection based on market conditions
+- **Risk Management** - Dynamic position sizing and stop-loss management
+- **Real-time Monitoring** - Telegram notifications and live updates
+- **24/7 Operation** - Automated trading without human intervention
 
-## 🚀 Швидкий запуск
+## 🛠 Technologies
 
-1. **Встановіть залежності:**
-   ```bash
-   pip install pybit python-telegram-bot pandas
+- Python 3.11+
+- Bybit API
+- Telegram Bot API
+- Pandas for data analysis
+- SQLite for data storage
+
+## 📊 Strategies
+
+- **Trend Following** - For strong trending markets
+- **Breakout** - For weak trends and consolidation
+- **Mean Reversion** - For ranging markets
+- **No Trade** - During chaotic/uncertain conditions
+
+## 🚀 Quick Start
+
+1. Clone the repository
+2. Install dependencies: `pip install -r requirements.txt`
+3. Copy `.env.example` to `.env` and configure your API keys
+4. Run: `python main_adaptive.py`
+
+## ⚙️ Configuration
+
+Create `.env` file with:
+```
+BYBIT_API_KEY=your_api_key
+BYBIT_API_SECRET=your_api_secret
+TELEGRAM_BOT_TOKEN=your_bot_token
+TELEGRAM_CHAT_ID=your_chat_id
+```
+
+## ⚠️ Disclaimer
+
+This bot is for educational purposes. Trading cryptocurrencies carries risk. Use at your own risk.
+
+## 📄 License
+
+MIT License - see [LICENSE](LICENSE) file for details
+
+## 📞 Contact
+
+- 📱 Telegram: [@Solipsist1](https://t.me/Solipsist1)
+- 💻 GitHub: [@Solipsist-crypto](https://github.com/Solipsist-crypto)
+
+---
+
+**Created by Solipsist**

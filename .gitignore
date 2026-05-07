@@ -1,6 +1,36 @@
-.env
-.venv/
-__pycache__/
-*.pyc
-.env.example
-key.sh
+# Secrets                                                                                              echo .env 
+*.env 
+key.sh 
+*.key 
+*.pem 
+ 
+# Python 
+__pycache__/ 
+*.pyc 
+.venv/ 
+venv/ 
+ 
+# Database 
+*.db 
+*.sqlite 
+ 
+# Logs 
+*.log 
+ 
+# Claude 
+.claude/ 
+ 
+# Scripts 
+*.bat 
+*.sh 
+ 
+# Backup 
+*_backup.py 
+main_backup.py 
+ 
+# Service 
+*.service 
+ 
+# Docs 
+INSTALL_SERVICE.md 
+README_ADAPTIVE.md 
